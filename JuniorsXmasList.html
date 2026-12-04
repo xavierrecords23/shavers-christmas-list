@@ -1,162 +1,143 @@
 <!doctype html>
+<html lang="en">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style> 
-body{
- background: #ffb347;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffb347">
+  <title>Junior's Christmas List</title>
 
-}
-img{
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-max-height:30vh;
-max-width:30vh;
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffb347;
+      color: black;
+      font-family: Arial, Helvetica, sans-serif;
+    }
 
-}
+    #divbox {
+      background-color: orange;
+      border: 10px solid white;
+      border-radius: 15px;
+      width: 650px;
+      height: 650px;
+      max-width: 100%;
+      max-height: calc(100vh - 24px);
+      max-height: calc(100dvh - 24px);
+      padding: 30px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
 
+    h1 {
+      margin-top: 0;
+      text-align: center;
+    }
 
-#divbox{
-background-color:orange;
-border-width:10px;
-border-color:white;
-border-radius:15px;
- width: 650px;
-            height: 650px;
-padding:30px;
-            max-height:80vh;
-            max-width:80vw;
-overflow-y:auto;
-position:absolute;
-left:50%;
-top:50%;
-transform:translate(-50%,-50%);
+    h3 {
+      margin-bottom: 8px;
+    }
 
-}
+    .gift {
+      margin-bottom: 26px;
+    }
 
+    .gift p {
+      margin: 8px 0;
+    }
 
+    .gift img {
+      display: block;
+      max-width: 100%;
+      max-height: 30vh;
+      height: auto;
+      object-fit: contain;
+    }
 
-    </style>
-    
+    a:link { color: blue; }
+    a:visited { color: purple; }
+    a:hover { color: red; }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 8px;
+        align-items: flex-start;
+      }
+
+      #divbox {
+        width: 100%;
+        height: auto;
+        max-height: calc(100vh - 16px);
+        max-height: calc(100dvh - 16px);
+        padding: 18px;
+        border-width: 7px;
+      }
+
+      .gift img {
+        max-width: 100%;
+        max-height: 35vh;
+        margin-top: 8px;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    
-    <div id='divbox'>
-      
-  <h3><a href="https://a.co/d/05Jy2yVe"> Spiderman Rocket</a></h3>    
-        
-    <p>Jump on the pad to launch the rocket</p>
-    <p>24.99$</p>
-    <img src='https://m.media-amazon.com/images/I/716VHQfPYDL._AC_SY300_SX300_QL70_FMwebp_.jpg'>
-<br>        
-        
-         <h3><a href="https://a.co/d/0c4MS8Fk"> Magneverse magnet blocks</a></h3>    
-        
-    <p> 24.99$</p>
-    <img src="https://m.media-amazon.com/images/I/91+MjU8fe3L._AC_SY300_SX300_QL70_FMwebp_.jpg">
-<br>     
+  <main id="divbox">
+    <h1>Junior's Christmas List</h1>
 
+    <section class="gift">
+      <h3><a href="https://a.co/d/05Jy2yVe" target="_blank" rel="noopener noreferrer">Spiderman Rocket</a></h3>
+      <p>Jump on the pad to launch the rocket</p>
+      <p>$24.99</p>
+      <img src="https://m.media-amazon.com/images/I/716VHQfPYDL._AC_SY300_SX300_QL70_FMwebp_.jpg" alt="Spiderman Rocket">
+    </section>
 
+    <section class="gift">
+      <h3><a href="https://a.co/d/0c4MS8Fk" target="_blank" rel="noopener noreferrer">Magneverse Magnet Blocks</a></h3>
+      <p>$24.99</p>
+      <img src="https://m.media-amazon.com/images/I/91+MjU8fe3L._AC_SY300_SX300_QL70_FMwebp_.jpg" alt="Magneverse magnet blocks">
+    </section>
 
+    <section class="gift">
+      <h3><a href="https://a.co/d/04UQZYiZ" target="_blank" rel="noopener noreferrer">Toy Rocket</a></h3>
+      <p>$41.98</p>
+      <img src="https://m.media-amazon.com/images/I/71hmX3eZRCL._AC_SY300_SX300_QL70_FMwebp_.jpg" alt="Toy rocket">
+    </section>
 
+    <section class="gift">
+      <h3><a href="https://a.co/d/0bXVYL9K" target="_blank" rel="noopener noreferrer">Spiderman Walkie Talkie</a></h3>
+      <p>$18.99</p>
+      <img src="https://m.media-amazon.com/images/I/718O0vJG-BL._AC_SY300_SX300_QL70_FMwebp_.jpg" alt="Spiderman walkie talkie">
+    </section>
 
+    <section class="gift">
+      <h3><a href="https://a.co/d/0dNArWa6" target="_blank" rel="noopener noreferrer">Handheld Retro Video Game</a></h3>
+      <p>$35.99</p>
+      <img src="https://m.media-amazon.com/images/I/71ULfEFQV9L._AC_SX679_.jpg" alt="Handheld retro video game">
+    </section>
 
- <h3> <a href='https://a.co/d/04UQZYiZ'> Toy Rocket </a></h3>    
-        
-    <p> 41.98$</p>
-    <img src="https://m.media-amazon.com/images/I/71hmX3eZRCL._AC_SY300_SX300_QL70_FMwebp_.jpg ">
-<br>     
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0CCSR4V9P" target="_blank" rel="noopener noreferrer">Hulk Gloves</a></h3>
+      <p>$24.97</p>
+      <img src="https://m.media-amazon.com/images/I/619vvXBZ8WL._AC_SX679_.jpg" alt="Hulk gloves">
+    </section>
 
-
-       
-       <h3> <a href= '     https://a.co/d/0bXVYL9K    '>Spiderman walkie Talki</a></h3>    
-        
-    <p> 18.99$</p>
-    <img src="https://m.media-amazon.com/images/I/718O0vJG-BL._AC_SY300_SX300_QL70_FMwebp_.jpg ">
-<br>      
-        
-        
-        
-        
-               
-
-
-
-
-       
-       <h3> <a href= '   https://a.co/d/0dNArWa6      '> Handheld retro video game </a></h3>    
-        
-    <p> 35.99$ </p>
-    <img src="https://m.media-amazon.com/images/I/71ULfEFQV9L._AC_SX679_.jpg ">
-<br>      
-
-
-       
-       <h3> <a href= '   https://www.amazon.com/dp/B0CCSR4V9P?ref_=cm_sw_r_cp_ud_dp_0BXPG9GDWRCV2YDD9BB5      '> Hulk Gloves </a></h3>    
-        
-    <p> 24.97$</p>
-    <img src="https://m.media-amazon.com/images/I/619vvXBZ8WL._AC_SX679_.jpg ">
-<br>     
-
-
-
-
-       <h3> <a href= ' https://www.amazon.com/Polkoliye-Light-Up-Archery-Suction-Birthday/dp/B0GSFQJYZP/ref=sr_1_100_sspa?dib=eyJ2IjoiMSJ9.wNsMJvGEfQ5I_99-xjH3D4uzMNUnOarJ5PYonuNjN8cRsyrBaD5D7qCYxB__PvSdR3d43GETo3Jge_DXDU-p5OrHT-gPHxKYcSnFxMGwucaVzkiETmkZnHcgYutwAKmOgtMbKxVhKVdpN0ELRhq7vWMg8gRLRPUAi6sJbfvPah3FW4dGoIKdn55xMOd23ufbM1ecA3Rwk2mitWnbnLF_ilvjkB08vxKPKcbNCx61TA_-OPmkKfNuXqWwXX-zkJd6wmxhsy4Ohvo75S-pNrVQicrhrc9I_hHgZV1G4CM1WLA.iAeBH73UeHTe32KlWvPf_OOVtH3ahVCVrlqEXXDuy9w&dib_tag=se&keywords=boy+toys&qid=1788997571&sr=8-100-spons&xpid=Q6a0DAQMGSv7R&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGZfbmV4dA&psc=1
-
-  '> Bow and Arrow toy </a></h3>    
-        
-    <p> </p>
-    
-    
-    <img src="https://m.media-amazon.com/images/I/712WZcCqZrL._AC_SX679_.jpg">
-    
-    
-<br>      
-
-
-
-       <h3> <a href= '   '>  </a></h3>    
-        
-    <p> </p>
-    
-    
-    <img src="">
-<br>      
-
-
-
-
-  <h3> <a href= '   '>  </a></h3>    
-        
-    <p> </p>
-    <img src="">
-<br>      
-
-
-
-  <h3> <a href= '   '>  </a></h3>    
-        
-    <p> </p>
-    
-    
-    <img src="">
-<br>      
-
-
-
-
-
-
-
-        
-        
-        
-        
-        
-        
-        
-        
-        
-    </div>
-    
-    
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/Polkoliye-Light-Up-Archery-Suction-Birthday/dp/B0GSFQJYZP" target="_blank" rel="noopener noreferrer">Bow and Arrow Toy</a></h3>
+      <p>Price not provided</p>
+      <img src="https://m.media-amazon.com/images/I/712WZcCqZrL._AC_SX679_.jpg" alt="Bow and arrow toy">
+    </section>
+  </main>
 </body>
+</html>
