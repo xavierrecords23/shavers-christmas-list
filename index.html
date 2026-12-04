@@ -161,7 +161,6 @@
             .name-button {
                 width: 100%;
                 max-width: 450px;
-
                 height: auto;
                 min-height: 64px;
 
@@ -210,23 +209,49 @@
 
     <main id="mainbox" aria-label="Christmas lists">
 
-        <button type="button" id="xavier-button" class="name-button">
+        <button type="button"
+            id="xavier-button"
+            class="name-button"
+            data-page="xavier_christmas_list.html">
             Xavier
         </button>
 
-        <button type="button" class="name-button">
+        <button type="button"
+            class="name-button"
+            data-page="KamiyahsXmasList.html">
             Kamiyah
         </button>
 
-        <button type="button" class="name-button">
+        <button type="button"
+            class="name-button"
+            data-page="JamiyahsXmasList.html">
             Jamiyah
         </button>
 
-        <button type="button" class="name-button">
+        <button type="button"
+            class="name-button"
+            data-page="JuniorsXmasList.html">
             Junior
         </button>
 
     </main>
+
+    <script>
+        // Handle navigation for all four buttons.
+
+        document.querySelectorAll(".name-button[data-page]")
+            .forEach((button) => {
+
+                button.addEventListener("click", () => {
+
+                    const page = button.dataset.page;
+
+                    window.location.href = page;
+
+                });
+
+            });
+    </script>
 
 </body>
 </html>
