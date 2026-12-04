@@ -1,0 +1,171 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffb347">
+  <title>Jamiyah's Christmas List</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      padding: 16px;
+      background: #ffb347;
+      color: black;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    #divbox {
+      width: 650px;
+      height: 650px;
+      max-width: 100%;
+      max-height: 90vh;
+      max-height: 90svh;
+      margin: 0 auto;
+      padding: 30px;
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+      background: orange;
+      border: 10px solid #f2a12a;
+      border-radius: 15px;
+    }
+
+    h1 {
+      margin: 0 0 26px;
+      text-align: center;
+    }
+
+    h3 {
+      margin: 0 0 8px;
+    }
+
+    a:link { color: blue; }
+    a:visited { color: purple; }
+    a:hover { color: red; }
+
+    .gift {
+      margin-bottom: 28px;
+    }
+
+    .gift p {
+      margin: 8px 0;
+    }
+
+    .gift img {
+      display: block;
+      width: auto;
+      max-width: 100%;
+      max-height: 30vh;
+      object-fit: contain;
+    }
+
+    .total {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 2px solid #f2a12a;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      #divbox {
+        width: 100%;
+        height: 88vh;
+        height: 88svh;
+        max-height: none;
+        padding: 20px;
+        border-width: 8px;
+      }
+
+      h1 {
+        font-size: clamp(1.45rem, 6vw, 2rem);
+      }
+
+      .gift img {
+        max-width: 100%;
+        max-height: 32vh;
+      }
+    }
+
+    @media (max-width: 360px) {
+      #divbox {
+        padding: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main id="divbox">
+    <h1>Jamiyah's Christmas List</h1>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0D6G65KSX" target="_blank" rel="noopener noreferrer">Princess Makeup and Jewelry Set</a></h3>
+      <p>$29.99</p>
+      <img src="https://m.media-amazon.com/images/I/919Mvv741yL._AC_SX679_.jpg" alt="Princess makeup and jewelry set" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0CHS2VNHC" target="_blank" rel="noopener noreferrer">Karaoke Machine with Microphones</a></h3>
+      <p>$20.89</p>
+      <img src="https://m.media-amazon.com/images/I/915QiaccDGL._AC_SX425_.jpg" alt="Karaoke machine with microphones" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0GZWZH2L8" target="_blank" rel="noopener noreferrer">Squishy Making Kit</a></h3>
+      <p>$27.99</p>
+      <img src="https://m.media-amazon.com/images/I/81y-GXnvBXL._AC_SX679_.jpg" alt="Squishy making kit" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B08PF4T8W1" target="_blank" rel="noopener noreferrer">Dance Mat</a></h3>
+      <p>$39.99</p>
+      <img src="https://m.media-amazon.com/images/I/81ZWELAkyWL._AC_SX569_.jpg" alt="Dance mat" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0D8DN3VDT" target="_blank" rel="noopener noreferrer">Robot Puppy</a></h3>
+      <p>$29.98</p>
+      <img src="https://m.media-amazon.com/images/I/81QIkUoE2NL._AC_SX679_.jpg" alt="Robot puppy" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0DG2VRFV7" target="_blank" rel="noopener noreferrer">Squishy Toys</a></h3>
+      <p>$9.99</p>
+      <img src="https://m.media-amazon.com/images/I/71Lx-bmXe+L._AC_SX679_.jpg" alt="Squishy toys" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0DFYPFRJG" target="_blank" rel="noopener noreferrer">Programmable Robot</a></h3>
+      <p>$42.99</p>
+      <img src="https://m.media-amazon.com/images/I/61CNqKLp8+L._AC_SX569_.jpg" alt="Programmable robot" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0GMPPJ17L" target="_blank" rel="noopener noreferrer">Pretend Makeup Set with Lights</a></h3>
+      <p>$34.99</p>
+      <img src="https://m.media-amazon.com/images/I/81RlNuWrf5L._AC_SX679_.jpg" alt="Pretend makeup set with lights" loading="lazy">
+    </section>
+
+    <section class="gift">
+      <h3><a href="https://www.amazon.com/dp/B0D7CQGK8X" target="_blank" rel="noopener noreferrer">Princess Wristwatch</a></h3>
+      <p>$22.99</p>
+      <img src="https://m.media-amazon.com/images/I/81CNQ1HlejL._AC_SX679_.jpg" alt="Princess wristwatch" loading="lazy">
+    </section>
+
+    <p class="total">Estimated total: $259.80</p>
+  </main>
+</body>
+</html>
