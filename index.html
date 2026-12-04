@@ -3,36 +3,39 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-
-    <!-- Makes the page scale properly on phones/tablets -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Xavier Project</title>
+    <meta name="theme-color" content="#8b3f00">
+    <title>Christmas Lists</title>
 
     <style>
         * {
             box-sizing: border-box;
         }
 
+        html {
+            min-height: 100%;
+        }
+
         body {
             margin: 0;
             min-height: 100vh;
+            min-height: 100svh;
+            padding: 16px;
 
             display: flex;
             justify-content: center;
             align-items: center;
 
+            overflow-x: hidden;
             background: #8b3f00;
             font-family: Arial, sans-serif;
         }
 
-        /* Main 650 x 650 division */
         #mainbox {
             width: 650px;
             height: 650px;
-
-            max-width: 90vw;
-            max-height: 90vh;
+            max-width: 100%;
+            max-height: none;
 
             background: #ffb347;
 
@@ -42,17 +45,16 @@
             align-items: center;
 
             gap: 25px;
-
             padding: 30px;
-
             border-radius: 15px;
         }
 
         .name-button {
             width: 80%;
             max-width: 450px;
-
+            min-height: 64px;
             height: 75px;
+            padding: 10px 16px;
 
             border: none;
             border-radius: 12px;
@@ -60,10 +62,14 @@
             background: #f28c00;
             color: white;
 
+            font: inherit;
             font-size: 25px;
             font-weight: bold;
+            text-align: center;
 
             cursor: pointer;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
 
             position: relative;
             z-index: 1;
@@ -71,30 +77,32 @@
             transition: transform 0.2s, background 0.2s;
         }
 
-        .name-button:hover {
-            transform: scale(1.04);
-            background: #ff9d00;
+        .name-button:focus-visible {
+            outline: 4px solid #402000;
+            outline-offset: 4px;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .name-button:hover {
+                transform: scale(1.04);
+                background: #ff9d00;
+            }
         }
 
         .name-button:active {
             transform: scale(0.98);
         }
 
-        /*
-            Xavier button
-            The gold outline moves around the button.
-        */
+        /* Xavier's animated gold outline */
+
         #xavier-button {
             overflow: hidden;
         }
 
         #xavier-button::before {
             content: "";
-
             position: absolute;
-
             inset: -4px;
-
             border-radius: 15px;
 
             background: conic-gradient(
@@ -108,19 +116,15 @@
             );
 
             z-index: -2;
-
             animation: movingGold 2s linear infinite;
         }
 
         #xavier-button::after {
             content: "";
-
             position: absolute;
-
             inset: 4px;
 
             background: #f28c00;
-
             border-radius: 9px;
 
             z-index: -1;
@@ -136,20 +140,67 @@
             }
         }
 
-        /* Extra responsiveness for small phones */
-        @media (max-width: 500px) {
-            #mainbox {
-                max-width: 92vw;
-                max-height: 92vh;
+        /* Phone and narrow-screen layout */
 
-                padding: 20px;
-                gap: 18px;
+        @media (max-width: 600px) {
+            body {
+                padding: 12px;
+            }
+
+            #mainbox {
+                width: 100%;
+                height: auto;
+                min-height: 0;
+
+                padding: clamp(18px, 5vw, 26px);
+                gap: clamp(14px, 3vh, 20px);
+
+                border-radius: 14px;
             }
 
             .name-button {
-                width: 90%;
-                height: 65px;
-                font-size: 21px;
+                width: 100%;
+                max-width: 450px;
+
+                height: auto;
+                min-height: 64px;
+
+                font-size: clamp(20px, 5.5vw, 23px);
+            }
+        }
+
+        /* Short landscape phone screens */
+
+        @media (max-height: 500px) and (max-width: 900px) {
+            body {
+                align-items: flex-start;
+                padding-top: 12px;
+                padding-bottom: 12px;
+            }
+
+            #mainbox {
+                height: auto;
+                min-height: 0;
+                gap: 12px;
+                padding: 16px;
+            }
+
+            .name-button {
+                min-height: 54px;
+                height: auto;
+                font-size: 19px;
+            }
+        }
+
+        /* Reduced-motion accessibility */
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
             }
         }
     </style>
@@ -157,26 +208,25 @@
 
 <body>
 
-    <div id="mainbox">
+    <main id="mainbox" aria-label="Christmas lists">
 
-        <button id="xavier-button" class="name-button">
+        <button type="button" id="xavier-button" class="name-button">
             Xavier
         </button>
 
-        <button class="name-button">
+        <button type="button" class="name-button">
             Kamiyah
         </button>
 
-        <button class="name-button">
+        <button type="button" class="name-button">
             Jamiyah
         </button>
 
-        <button class="name-button">
+        <button type="button" class="name-button">
             Junior
         </button>
 
-    </div>
+    </main>
 
 </body>
 </html>
-```
